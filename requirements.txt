@@ -1,0 +1,5 @@
+PyQt6>=6.8,<7
+pydantic>=2.10,<3
+python-dotenv>=1.0,<2
+pytest>=8.3,<9
+SQLAlchemy>=2.0,<3
